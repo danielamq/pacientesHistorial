@@ -51,7 +51,6 @@ public class PacienteService {
         return pacienteRepository.save(pacienteActualizar);
     }
 
-
     public List<PacienteEntity> listarPacientes() {
         return pacienteRepository.findAll();
     }
